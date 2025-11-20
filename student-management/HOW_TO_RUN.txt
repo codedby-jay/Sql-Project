@@ -1,0 +1,66 @@
+========================================
+  HOW TO RUN - ONE CLICK
+========================================
+
+METHOD 1: Double-Click (EASIEST)
+---------------------------------
+1. Open File Explorer
+2. Navigate to: student-management folder
+3. Double-click: run_project.bat
+4. If Windows asks, click "Run anyway" or "Yes"
+
+That's it! The launcher will:
+  ✓ Check MySQL
+  ✓ Start MySQL if needed
+  ✓ Setup Python
+  ✓ Create database
+  ✓ Start Backend (port 5000)
+  ✓ Start Frontend (port 5173)
+  ✓ Open browser automatically
+
+METHOD 2: Right-Click PowerShell Script
+-----------------------------------------
+1. Right-click: START_HERE.ps1
+2. Select: "Run with PowerShell"
+3. If you get execution policy error, run this first:
+   powershell -Command "Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser"
+
+METHOD 3: From Command Line
+----------------------------
+Open PowerShell in student-management folder:
+  .\run_project.bat
+
+========================================
+  TROUBLESHOOTING
+========================================
+
+If you see "'@' is not recognized":
+  → Use METHOD 2 (START_HERE.ps1) instead
+
+If MySQL doesn't start:
+  → Open XAMPP Control Panel manually
+  → Click "Start" next to MySQL
+  → Then run launcher again
+
+If database creation fails:
+  → Open phpMyAdmin (XAMPP → Admin)
+  → Click "SQL" tab
+  → Copy content from database.sql
+  → Paste and click "Go"
+
+========================================
+  AFTER RUNNING
+========================================
+
+You'll see:
+  • Launcher window (shows progress)
+  • Backend window (Flask API)
+  • Frontend window (HTTP server)
+  • Browser opens to http://localhost:5173
+
+KEEP THE TWO WINDOWS OPEN while using the app!
+
+To stop: Close the two PowerShell windows
+
+========================================
+
